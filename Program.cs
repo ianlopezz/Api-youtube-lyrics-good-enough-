@@ -135,6 +135,7 @@ class Program
     }
     return list;
 }
+//timing de la cancion//
     static void SimulateSong(List<(int time, string line)> lyrics)
     {
         var startTime = DateTime.Now;

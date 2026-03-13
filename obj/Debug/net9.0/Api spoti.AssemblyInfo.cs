@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Api spoti")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0ffb0414af50b43ab2d13e57149b5642c1a4a038")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a2fb284132f2c7878139418adb8faaedad8016b4")]
 [assembly: System.Reflection.AssemblyProductAttribute("Api spoti")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Api spoti")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
